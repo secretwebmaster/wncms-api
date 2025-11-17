@@ -1,0 +1,18 @@
+{
+    "name": "secretwebmaster/wncms-api",
+    "description": "WNCMS API management and usage logging package",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "WncmsApi\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "WncmsApi\\Providers\\WncmsApiServiceProvider"
+            ]
+        }
+    }
+}
